@@ -1,0 +1,23 @@
+block,scope,n,engine,stat,value,target
+MEDIATION,local_n23,23.0,dual(turn+SES),OLS/frozen_logR,75.0133,75.0
+MEDIATION,local_n23,23.0,dual(turn+SES),WLS/frozen_logR,108.9652,75.0
+MEDIATION,local_n23,23.0,dual(turn+SES),OLS/pair_logR_BC,58.4116,75.0
+MEDIATION,local_n23,23.0,dual(turn+SES),WLS/pair_logR_BC,77.7769,75.0
+SHAPLEY,local_n23,23.0,turnover,LMG_share_pct,64.0013,
+SHAPLEY,local_n23,23.0,variable_selection,LMG_share_pct,35.1219,
+SHAPLEY,local_n23,23.0,dominance_release,LMG_share_pct,0.8768,
+SHAPLEY,all_35,35.0,turnover,LMG_share_pct,71.7219,
+SHAPLEY,all_35,35.0,variable_selection,LMG_share_pct,21.1033,
+SHAPLEY,all_35,35.0,dominance_release,LMG_share_pct,7.1749,
+PANEL_B,local_n23,23.0,,pearson_r,0.7132225981252409,0.71
+PANEL_B,local_n23,23.0,,R2_pct,50.8686,50.9
+PANEL_B,local_n23,23.0,,P,0.0001333374746549962,0.00013
+PANEL_B,all_35,35.0,,pearson_r,0.5789225409008475,0.58
+PANEL_B,all_35,35.0,,R2_pct,33.5151,
+PANEL_B,all_35,35.0,,P,0.0002689893110851949,
+PANEL_D,joint,,Paired Bray-Curtis,resistance_pct,130.3575,130.4
+PANEL_D,joint,,Variable selection (SES),resistance_pct,92.5792,92.6
+PANEL_D,joint,,Core-lock release (RC stochastic),resistance_pct,85.8602,85.9
+PANEL_D,joint,,Richness (observed S),resistance_pct,67.6487,67.6
+PANEL_D,joint,,Pure turnover,resistance_pct,64.2889,64.3
+PANEL_D,joint,,Dominance release (Top3),resistance_pct,40.5154,40.5

@@ -1,0 +1,169 @@
+person_key,group,distance,habitat_name
+RA_China_2015::C62,control,0.503219794721589,Saliva
+RA_China_2015::C24,control,0.64731295168546,Saliva
+RA_China_2015::C26,control,0.496836081110047,Saliva
+RA_China_2015::C126_S,control,0.492447392174342,Saliva
+RA_China_2015::D104,case,0.547361607085883,Saliva
+RA_China_2015::C104_R,control,0.602926493573428,Saliva
+RA_China_2015::D100,case,0.430236183830825,Saliva
+RA_China_2015::D130,case,0.457620936904472,Saliva
+RA_China_2015::D190,case,0.429508624948195,Saliva
+RA_China_2015::D43,case,0.52502680053562,Saliva
+RA_China_2015::C36,control,0.450075724577989,Saliva
+RA_China_2015::C53,control,0.45682231880607,Saliva
+RA_China_2015::C51,control,0.464494421035368,Saliva
+RA_China_2015::C50,control,0.481853454170568,Saliva
+RA_China_2015::D94,case,0.483405369622066,Saliva
+RA_China_2015::D132,case,0.451370940322171,Saliva
+RA_China_2015::C130_S,control,0.583818286760179,Saliva
+RA_China_2015::D51,case,0.596345670747342,Saliva
+RA_China_2015::C19,control,0.676198781237405,Saliva
+RA_China_2015::C59,control,0.524680806846102,Saliva
+RA_China_2015::C68,control,0.517177911435497,Saliva
+RA_China_2015::D114,case,0.510644981362432,Saliva
+RA_China_2015::D124,case,0.514871061888401,Saliva
+RA_China_2015::D60,case,0.48637006471856,Saliva
+RA_China_2015::C15H,control,0.587996492364454,Saliva
+RA_China_2015::D82,case,0.512247366330657,Saliva
+RA_China_2015::D57,case,0.545375381586961,Saliva
+RA_China_2015::D62,case,0.511107413632749,Saliva
+RA_China_2015::D126,case,0.450258767228974,Saliva
+RA_China_2015::D86,case,0.48748429481145,Saliva
+RA_China_2015::C43,control,0.485216688725672,Saliva
+RA_China_2015::C47,control,0.528293019055605,Saliva
+RA_China_2015::D122,case,0.449202501141,Saliva
+RA_China_2015::D90,case,0.537030782441317,Saliva
+RA_China_2015::C3,control,0.603692228320386,Saliva
+RA_China_2015::C51_S,control,0.628803578547231,Saliva
+RA_China_2015::C18,control,0.548988620892434,Saliva
+RA_China_2015::D53,case,0.481295739863813,Saliva
+RA_China_2015::D121,case,0.538661286833313,Saliva
+RA_China_2015::C7,control,0.62012455334059,Saliva
+RA_China_2015::C70,control,0.533363504440808,Saliva
+RA_China_2015::C22_R,control,0.499164834195052,Saliva
+RA_China_2015::C150_R,control,0.647627700061711,Saliva
+RA_China_2015::C164_S,control,0.547696862043425,Saliva
+RA_China_2015::C12,control,0.569946354234746,Saliva
+RA_China_2015::C71,control,0.487486884668617,Saliva
+RA_China_2015::C31,control,0.498003437716454,Saliva
+RA_China_2015::D158,case,0.476197140886535,Saliva
+RA_China_2015::D166,case,0.451722353625092,Saliva
+RA_China_2015::C1,control,0.5565913977656,Saliva
+RA_China_2015::D25,case,0.464482297979863,Saliva
+RA_China_2015::C168_R,control,0.641139345917147,Saliva
+RA_China_2015::C147_R,control,0.589876246361996,Saliva
+RA_China_2015::D73,case,0.572071456675332,Saliva
+RA_China_2015::D117,case,0.434167464165323,Saliva
+RA_China_2015::C32,control,0.514299050865365,Saliva
+RA_China_2015::C40,control,0.520546570734291,Saliva
+RA_China_2015::C72,control,0.488208781010518,Saliva
+RA_China_2015::C14,control,0.464066173025414,Saliva
+RA_China_2015::C13,control,0.537741242888455,Saliva
+RA_China_2015::D118,case,0.464804001158246,Saliva
+RA_China_2015::D150,case,0.648636843182515,Saliva
+RA_China_2015::C10,control,0.516974844486797,Saliva
+RA_China_2015::D144,case,0.494446162286252,Saliva
+RA_China_2015::D178,case,0.566691558528591,Saliva
+RA_China_2015::D108,case,0.436492934028443,Saliva
+RA_China_2015::C93,control,0.529427767742691,Saliva
+RA_China_2015::C29,control,0.452737829495084,Saliva
+RA_China_2015::D69,case,0.475436487089697,Saliva
+RA_China_2015::D177,case,0.630012806772206,Saliva
+RA_China_2015::D145,case,0.477817701540714,Saliva
+RA_China_2015::C9_S,control,0.477921642857883,Saliva
+RA_China_2015::D113,case,0.478559543348847,Saliva
+RA_China_2015::D185,case,0.527050744954901,Saliva
+RA_China_2015::D147,case,0.756147035290297,Saliva
+RA_China_2015::D179,case,0.514053514395638,Saliva
+RA_China_2015::C27,control,0.479749581642019,Saliva
+RA_China_2015::C89,control,0.459159467600683,Saliva
+RA_China_2015::D188,case,0.550512152463271,Saliva
+RA_China_2015::D182,case,0.482755272657262,Saliva
+RA_China_2015::C145_R,control,0.533912157447276,Saliva
+RA_China_2015::D15,case,0.508097396017442,Saliva
+RA_China_2015::D41,case,0.801359758316807,Saliva
+RA_China_2015::D9,case,0.51773404866108,Saliva
+RA_China_2015::D132,case,0.523552517926103,Dental surface
+RA_China_2015::D43,case,0.575694450966008,Dental surface
+RA_China_2015::C10,control,0.562538684705235,Dental surface
+RA_China_2015::C19,control,0.486092597252085,Dental surface
+RA_China_2015::C15H,control,0.594393496949111,Dental surface
+RA_China_2015::C27,control,0.50112775314948,Dental surface
+RA_China_2015::D41,case,0.797137668400053,Dental surface
+RA_China_2015::D144,case,0.579713596795351,Dental surface
+RA_China_2015::C9_S,control,0.554832650169083,Dental surface
+RA_China_2015::D53,case,0.556030578073373,Dental surface
+RA_China_2015::D51,case,0.605435118648489,Dental surface
+RA_China_2015::D117,case,0.545782750962461,Dental surface
+RA_China_2015::D150,case,0.720425970165298,Dental surface
+RA_China_2015::C145_R,control,0.684854854697961,Dental surface
+RA_China_2015::C18,control,0.708252688237442,Dental surface
+RA_China_2015::C12,control,0.484776586648967,Dental surface
+RA_China_2015::C72,control,0.51258852536089,Dental surface
+RA_China_2015::C24,control,0.628674431537067,Dental surface
+RA_China_2015::C13,control,0.488959144042755,Dental surface
+RA_China_2015::D147,case,0.653300718351268,Dental surface
+RA_China_2015::D145,case,0.595317969441161,Dental surface
+RA_China_2015::D114,case,0.601451513062805,Dental surface
+RA_China_2015::C51_S,control,0.545407320608986,Dental surface
+RA_China_2015::D9,case,0.736430843785876,Dental surface
+RA_China_2015::C29,control,0.601006219210014,Dental surface
+RA_China_2015::C7,control,0.624958994358971,Dental surface
+RA_China_2015::C89,control,0.596957167526073,Dental surface
+RA_China_2015::D122,case,0.6957911807421,Dental surface
+RA_China_2015::D124,case,0.628235881340532,Dental surface
+RA_China_2015::D130,case,0.623950513685391,Dental surface
+RA_China_2015::C130_S,control,0.594191418352682,Dental surface
+RA_China_2015::C36,control,0.485857301274834,Dental surface
+RA_China_2015::C14,control,0.541274810461186,Dental surface
+RA_China_2015::C40,control,0.542377451997042,Dental surface
+RA_China_2015::C93,control,0.526105940271272,Dental surface
+RA_China_2015::C126_S,control,0.551550181235342,Dental surface
+RA_China_2015::D121,case,0.539607230425564,Dental surface
+RA_China_2015::D118,case,0.530605979237764,Dental surface
+RA_China_2015::D126,case,0.553037329293778,Dental surface
+RA_China_2015::C59,control,0.49045572646566,Dental surface
+RA_China_2015::C70,control,0.52408394022539,Dental surface
+RA_China_2015::C3,control,0.485542201934175,Dental surface
+RA_China_2015::C31,control,0.636082072175066,Dental surface
+RA_China_2015::D86,case,0.575423695011762,Dental surface
+RA_China_2015::C104_R,control,0.512306351799418,Dental surface
+RA_China_2015::D94,case,0.541906720906324,Dental surface
+RA_China_2015::D185,case,0.530014701459054,Dental surface
+RA_China_2015::D166,case,0.643543994957397,Dental surface
+RA_China_2015::C168_R,control,0.770849942595455,Dental surface
+RA_China_2015::D182,case,0.835410821113289,Dental surface
+RA_China_2015::D177,case,0.668479844072317,Dental surface
+RA_China_2015::D113,case,0.647170156897003,Dental surface
+RA_China_2015::D90,case,0.657532375404932,Dental surface
+RA_China_2015::C26,control,0.576504889578611,Dental surface
+RA_China_2015::C1,control,0.621099009024053,Dental surface
+RA_China_2015::C32,control,0.481718699191889,Dental surface
+RA_China_2015::D178,case,0.563530480608193,Dental surface
+RA_China_2015::C164_S,control,0.589580016175433,Dental surface
+RA_China_2015::D104,case,0.617867177723428,Dental surface
+RA_China_2015::D100,case,0.551715159507127,Dental surface
+RA_China_2015::D82,case,0.528004802231453,Dental surface
+RA_China_2015::D158,case,0.780038873827805,Dental surface
+RA_China_2015::D179,case,0.640395053925523,Dental surface
+RA_China_2015::C147_R,control,0.602200238617452,Dental surface
+RA_China_2015::D190,case,0.603938981474282,Dental surface
+RA_China_2015::D15,case,0.602508821523596,Dental surface
+RA_China_2015::C71,control,0.504076996307288,Dental surface
+RA_China_2015::C68,control,0.54061027372618,Dental surface
+RA_China_2015::D57,case,0.564758804138821,Dental surface
+RA_China_2015::D188,case,0.668547874473088,Dental surface
+RA_China_2015::D108,case,0.538732261687301,Dental surface
+RA_China_2015::D73,case,0.586201350980404,Dental surface
+RA_China_2015::D25,case,0.52892348378555,Dental surface
+RA_China_2015::D60,case,0.48710313368488,Dental surface
+RA_China_2015::C50,control,0.507367343630547,Dental surface
+RA_China_2015::C51,control,0.539170405462276,Dental surface
+RA_China_2015::C53,control,0.536214764396959,Dental surface
+RA_China_2015::C43,control,0.601415772063589,Dental surface
+RA_China_2015::C47,control,0.473621645261064,Dental surface
+RA_China_2015::C62,control,0.545548325791557,Dental surface
+RA_China_2015::C150_R,control,0.640513258312699,Dental surface
+RA_China_2015::D69,case,0.565229382083175,Dental surface
+RA_China_2015::D62,case,0.691912109221483,Dental surface
+RA_China_2015::C22_R,control,0.57050081519471,Dental surface

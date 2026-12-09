@@ -1,0 +1,6 @@
+outcome,paired_N,dental_minus_saliva,CI_low,CI_high,p,cohort,note,q
+Shannon,84,-0.41674771939033584,-0.5407485110361658,-0.2927469277445059,7.475781468926568e-09,RA_China_2015,paired subsites; not independent replication,1.4951562937853137e-08
+nitrate_strict_clr,84,-1.1710014684200025,-1.470083989193411,-0.871918947646594,5.069776830075043e-10,RA_China_2015,paired subsites; not independent replication,2.027910732030017e-09
+acidogenic_clr,84,-0.11059328291387152,-0.40377633831670245,0.18258977248895944,0.4950202487156131,RA_China_2015,paired subsites; not independent replication,0.4950202487156131
+anaerobe_core_clr,84,-1.038661295386591,-1.4820816512862667,-0.5952409394869154,1.0735644969590208e-05,RA_China_2015,paired subsites; not independent replication,1.4314193292786945e-05
+dispersion_distance_clinical_x_habitat,84,0.06871661411303584,0.032747349401111465,0.10468587882496022,0.00027643807580528067,RA_China_2015,case-control contrast of within-person dental minus saliva dispersion distances; conditional fitted medians; one cohort,

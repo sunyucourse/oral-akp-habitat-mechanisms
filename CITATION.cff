@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: If you use this software and data, please cite them as below.
+type: software
+title: >-
+  Habitat-dependent Anna Karenina assembly in the human oral microbiome is
+  driven by species turnover and variable selection and resisted by local
+  biofilms
+authors:
+  - family-names: Fu
+    given-names: Xi
+    affiliation: Guangdong Pharmaceutical University
+  - family-names: Sun
+    given-names: Yu
+    affiliation: South China Agricultural University
+version: 1.0.0
+date-released: 2026-12-09
+license: "MIT AND CC-BY-4.0"
+keywords:
+  - Anna Karenina principle
+  - oral microbiome
+  - community assembly
+  - species turnover
+  - variable selection
+  - biofilm resistance
