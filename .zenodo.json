@@ -1,0 +1,27 @@
+{
+  "title": "Habitat-dependent Anna Karenina assembly in the human oral microbiome is driven by species turnover and variable selection and resisted by local biofilms",
+  "description": "Reproducible code and frozen statistical inputs for the dual-layer oral Anna Karenina Principle study: 32 public cohorts, 16 countries, 14 diseases, 35 clinical contrast cells, N = 2,865 unique persons (Layer 1: 16S amplicon, genus level; Layer 2: shotgun metagenomics, species level). Scripts reproduce all pooled tables, meta-regressions, mechanism analyses and the four main figures from the frozen inputs. Funding: National Natural Science Foundation of China (NSFC) Key Program 42530702.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Fu, Xi",
+      "affiliation": "Guangdong Pharmaceutical University"
+    },
+    {
+      "name": "Sun, Yu",
+      "affiliation": "South China Agricultural University"
+    }
+  ],
+  "keywords": [
+    "Anna Karenina principle",
+    "oral microbiome",
+    "community assembly",
+    "species turnover",
+    "variable selection",
+    "biofilm resistance"
+  ],
+  "notes": "Code under MIT License; derived summary data tables and figures under CC-BY-4.0. Funding: National Natural Science Foundation of China (NSFC) Key Program 42530702."
+}
